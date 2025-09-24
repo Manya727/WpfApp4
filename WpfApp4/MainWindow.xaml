@@ -1,0 +1,46 @@
+﻿<Window x:Class="Pizza.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Pizza"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="700" Width="800">
+    <Grid>
+        <StackPanel Margin="10">
+            <TextBlock Text="Válassza ki pizza tésztáját!" FontWeight="Bold" Margin="0,0,0,5"/>
+
+            <ListBox x:Name="lb_teszta" Margin="0,5,0,5">
+                <ListBoxItem x:Name="lb_vekony" Content="Vékony"></ListBoxItem>
+                <ListBoxItem x:Name="lb_normal" Content="Normál"></ListBoxItem>
+                <ListBoxItem x:Name="lb_vastag" Content="Vastag"></ListBoxItem>
+            </ListBox>
+
+            <TextBlock Text="Válaszd ki a pizza méretét!" FontWeight="Bold" Margin="0,5,0,5"/>
+
+            <ComboBox x:Name="cb_meret" Margin="0,5,0,5">
+                <ComboBoxItem x:Name="cb_kicsi" Content="Kicsi"></ComboBoxItem>
+                <ComboBoxItem x:Name="cb_kozepes" Content="Közpes"></ComboBoxItem>
+                <ComboBoxItem x:Name="cb_nagy" Content="Nagy"></ComboBoxItem>
+                <ComboBoxItem x:Name="cb_extranagy" Content="ExtraNagy"></ComboBoxItem>
+            </ComboBox>
+
+            <TextBlock Text="Válaszd ki a feltéteket" FontWeight="Bold" Margin="0,5,0,5"/>
+            <CheckBox x:Name="chb_sonka" Content="Sonka"/>
+            <CheckBox x:Name="chb_sajt" Content="Sajt"/>
+            <CheckBox x:Name="chb_halapenjo" Content="Halapenjo"/>
+            <CheckBox x:Name="chb_kukorica" Content="Kukorica"/>
+            <CheckBox x:Name="chb_gomba" Content="Gomba"/>
+
+
+            <TextBlock Text="Válaszd ki hogyan szeretnéd átvenni a rendelésed!" FontWeight="Bold" Margin="0,5,0,5"/>
+
+            <RadioButton x:Name="rb_szemelyes" Content="Személyes átvétel" GroupName="atvetel"/>
+            <RadioButton x:Name="rb_kisszalitas" Content="Házhoz szállítás" GroupName="atvetel"/>
+
+            <Button x:Name="btn_rendeles" Content="Rendelés" Margin="0,10,0,10" Click="btn_rendeles_Click"/>
+            <TextBlock x:Name="txt_Eredmeny" FontSize="13" />
+
+        </StackPanel>
+    </Grid>
+</Window>
